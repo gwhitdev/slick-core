@@ -435,7 +435,7 @@ describe("AgentRunner", () => {
         cwd: expect.stringMatching(/work[\\/]app$/),
         settings: { model: "claude-opus-5-5", maxTurns: 9, maxBudgetUsd: 0.75, timeoutMs: 120_000 },
       });
-      event(conn, "agent.config", { type: "agent.config", agentId: "m_claude", config: { cwd: "C:\\Windows" } });
+      event(conn, "agent.config", { type: "agent.config", agentId: "m_claude", config: { cwd: "../outside" } });
       conn.deliver({ seq: 2 });
       await runner.idle();
       expect(requests[1]!.cwd).toBe("C:\\work");
