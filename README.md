@@ -114,11 +114,9 @@ runtime. CI runs lint, typecheck and tests on every push and pull request.
 
 ## Contributing
 
-Issues and pull requests are welcome. Please:
-
-1. Open an issue first for anything larger than a small fix.
-2. Add or update tests with your change.
-3. Run `npm run lint`, `npm run typecheck` and `npm test` before opening the PR.
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+First-time contributors sign a short [Contributor License Agreement](CLA.md)
+by commenting on their pull request.
 
 ## Security
 
