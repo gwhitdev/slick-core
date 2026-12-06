@@ -1,0 +1,16 @@
+{
+  "name": "@slick/shared",
+  "private": true,
+  "type": "module",
+  "description": "Wire types shared by worker, web and runner. TypeScript source only, no build step.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.12"
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Slick</title>
+  <rect width="512" height="512" fill="#0369a1"/>
+  <g transform="translate(76.8 76.8) scale(0.7)">
+    <path d="M136 152h240a40 40 0 0 1 40 40v120a40 40 0 0 1-40 40H244l-76 60v-60h-32a40 40 0 0 1-40-40V192a40 40 0 0 1 40-40z" fill="#fff"/>
+    <circle cx="196" cy="252" r="22" fill="#0369a1"/>
+    <circle cx="256" cy="252" r="22" fill="#0369a1"/>
+    <circle cx="316" cy="252" r="22" fill="#0369a1"/>
+  </g>
+</svg>

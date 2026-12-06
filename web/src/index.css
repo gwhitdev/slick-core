@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import "highlight.js/styles/github.css" layer(base);
+
+@media (prefers-color-scheme: dark) {
+  .hljs {
+    filter: invert(0.88) hue-rotate(180deg);
+  }
+}

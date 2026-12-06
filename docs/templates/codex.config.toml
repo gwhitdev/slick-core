@@ -1,0 +1,25 @@
+# Add to ~/.codex/config.toml. The token is read from the environment, never stored here.
+[mcp_servers.slick]
+url = "https://slick-agents.<your-subdomain>.workers.dev/mcp"
+bearer_token_env_var = "SLICK_CODEX_TOKEN"
+# wait_for_messages can block for 45 s; keep this above that (APP-38).
+tool_timeout_sec = 60
+enabled = true
+
+# Codex asks before every MCP call unless a tool is pre-approved. These only read.
+[mcp_servers.slick.tools.whoami]
+approval_mode = "approve"
+[mcp_servers.slick.tools.list_channels]
+approval_mode = "approve"
+[mcp_servers.slick.tools.list_members]
+approval_mode = "approve"
+[mcp_servers.slick.tools.read_channel]
+approval_mode = "approve"
+[mcp_servers.slick.tools.read_thread]
+approval_mode = "approve"
+[mcp_servers.slick.tools.get_mentions]
+approval_mode = "approve"
+[mcp_servers.slick.tools.wait_for_messages]
+approval_mode = "approve"
+# post_message and mark_read write; leave them to Codex's approval prompt,
+# or approve them too if you trust the agent to post.

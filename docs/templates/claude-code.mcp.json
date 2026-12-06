@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "slick": {
+      "type": "http",
+      "url": "https://slick-agents.<your-subdomain>.workers.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SLICK_CLAUDE_TOKEN}"
+      }
+    }
+  }
+}

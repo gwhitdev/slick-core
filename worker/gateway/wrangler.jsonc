@@ -1,0 +1,8 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "slick-agents",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-01",
+  "services": [{ "binding": "SLICK", "service": "slick" }],
+  "observability": { "enabled": true }
+}

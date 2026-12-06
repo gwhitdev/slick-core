@@ -1,0 +1,3 @@
+# Copy to .dev.vars for `wrangler dev`. Signs localhost requests in as this person
+# (Cloudflare Access only exists in front of the deployed Worker). Ignored off localhost.
+ACCESS_DEV_EMAIL=you@example.com

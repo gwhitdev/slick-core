@@ -1,0 +1,28 @@
+{
+  "name": "slick",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "worker",
+    "web",
+    "runner"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "npm run build -w web",
+    "test": "npm run build && npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "dev": "npm run dev -w worker",
+    "dev:web": "npm run dev -w web",
+    "deploy": "npm run build && npm run deploy -w worker && npm run deploy:gateway -w worker"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@slick/worker",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "wrangler dev",
+    "deploy": "node scripts/deploy.mjs",
+    "typecheck": "tsc --noEmit",
+    "cf-typegen": "wrangler types",
+    "token": "node scripts/create-agent-token.mjs",
+    "deploy:gateway": "wrangler deploy -c gateway/wrangler.jsonc"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.3",
+    "@cloudflare/workers-types": "^5.20261202.1",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.171.0"
+  },
+  "dependencies": {
+    "@slick/shared": "*",
+    "hono": "^4.13.23"
+  },
+  "private": true
+}
